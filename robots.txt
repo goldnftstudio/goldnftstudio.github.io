@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://achorunescape.github.io/sitemap.xml
+Sitemap: https://goldnftstudio.github.io/sitemap.xml
